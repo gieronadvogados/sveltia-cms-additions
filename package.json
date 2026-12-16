@@ -6,6 +6,7 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
+    "build": "echo no-build",
     "deploy": "wrangler deploy",
     "dev": "wrangler dev"
   },
